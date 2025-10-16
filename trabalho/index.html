@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT"
+      crossorigin="anonymous"
+      />
+    <style>
+      body {
+        background-color: #121212;
+      }
+    </style>
+    <title>Hunter x Hunter</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href=""
+          ><img src="img/imag.png" alt="Hunter" height="100" id="logo"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav ms-auto">
+            <a
+              class="nav-link active ms-3 fs-4"
+              aria-current="page"
+              href="#sinopse-hunter"
+              ><h4>Sinopse</h4></a
+            >
+            <a
+              class="nav-link active ms-3 fs-4"
+              aria-current="page"
+              href="#table-hunter"
+              ><h4>Arcos e Filers</h4></a
+            >
+
+            <a
+              class="nav-link active ms-3 fs-4"
+              aria-current="page"
+              href="#personagens-hunters"
+              ><h4>Personagens</h4></a
+            >
+            <a
+              class="nav-link active ms-3 fs-4"
+              aria-current="page"
+              href="Pages/index_Login.html"
+            >
+              <h4>Login</h4>
+            </a>
+            <div class="dropdown">
+              <button
+                class="btn btn-secondary dropdown-toggle ms-3 fs-4"
+                type="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Outros
+              </button>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item ms-3" href="#Fanarts"><h5> Fanarts</h5></a>
+                </li>
+                <li>
+                  <a class="dropdown-item ms-3" href="#Musicas e Aberturas"
+                    ><h5>Musicas e Aberturas</h5></a
+                  >
+                </li>
+              </ul>
+            </div>
+            <br />
+            <form class="d-flex ms-3" role="search">
+              <input
+                class="form-control me-2"
+                type="search"
+                placeholder="Buscar"
+                aria-label="Search"
+              />
+              <button class="btn btn-secondary" type="submit">
+                Buscar
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="container mt-4">
+      <div id="carouselhunter" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <a href="Pages/index_carrosel_notice2.html">
+              <img
+                src="img/img_trabalho-2.jpg"
+                class="d-block w-100 img-fluid"
+                alt="..."
+                style="height: 300px; object-fit: cover"
+              />
+            </a>
+            <div class="carousel-caption" style="bottom: 5px">
+              <h5 style="color: white; text-shadow: 2px 2px 4px black">
+                HUNTER×HUNTER NEN×IMPACT
+              </h5>
+              <p style="color: white; text-shadow: 2px 2px 4px black">
+                O primeiro jogo de luta HUNTER×HUNTER em lança nesse ano ainda
+              </p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <a href="Pages/index_carrosel_notice.html">
+              <img
+                src="img/img_trabalho-3.jpg"
+                class="d-block w-100 img-fluid"
+                alt="..."
+                style="height: 300px; object-fit: cover"
+              />
+            </a>
+            <div class="carousel-caption" style="bottom: 5px">
+              <h2 style="color: black; text-shadow: 2px 2px 4px white">
+                A Tragédia de Kurapika e Chrollo
+              </h2>
+              <p style="color: black; text-shadow: 2px 2px 4px white">
+                Um Paralelo Doloroso em Hunter x Hunter
+              </p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <a href="Pages/index_carrosel_notice3.html">
+            <img
+              src="img/img_trabalho-4.jpg"
+              class="d-block w-100 img-fluid"
+              alt="..."
+              style="height: 300px; object-fit: cover"
+            />
+            </a>
+            <div class="carousel-caption" style="bottom: 5px">
+              <h5 style="color: white; text-shadow: 2px 2px 4px black">
+                O final de HunterxHunter
+              </h5>
+              <p style="color: white; text-shadow: 2px 2px 4px black">
+                Criador de Hunter x Hunter revela oficialmente o final da série
+                caso ele morra antes de completar o mangá
+              </p>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselhunter"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselhunter"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="container container-md text-center mt-4" id="sinopse-hunter">
+      <h2 class="text-white">Sinopse</h2>
+    </div>
+    <div class="container container-fluid text-center mt-2">
+      <p class="text-white">
+        Em Hunter x Hunter, o jovem Gon se apega ao legado de seu desconhecido
+        pai e sonha em se tornar um Hunter, um caçador de tesouros e artefatos
+        místicos. Ao descobrir que o pai está vivo, ele sai em uma missão para
+        encontrá-lo enquanto tenta se tornar um Hunter profissional. Ele conhece
+        Killua, Kurapika e Leorio, que compartilham as mesmas aspirações que ele
+        e juntos embarcam em perigosas e emocionantes aventuras.
+      </p>
+    </div>
+    <div class="container-fluid mt-4">
+      <h1 class="text-center text-white" id="table-hunter">Arcos e Filers</h1>
+    </div>
+    <div class="container my-4">
+      <table
+        class="table table-hover table-bordered table-dark table-striped rounded-3 overflow-hidden"
+      >
+        <thead>
+          <tr>
+            <th scope="col">Arcos</th>
+            <th scope="col">Anime de 1999</th>
+            <th scope="col">Anime de 2011</th>
+            <th scope="col">Manga</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Exame Hunter</td>
+            <td>
+              Episódio 1 a 31(2, 7, 18 a 20 filler; 4 a 6, 11, 12, 26, 27 semi)
+            </td>
+            <td>Episódio 1 a 21(12 semi; 13 filler)</td>
+            <td>Capítulo 1 a 38</td>
+          </tr>
+          <tr>
+            <td>Família Zoldyck</td>
+            <td>Episódio 32 a 36 (32 a 34 semi)</td>
+            <td>Episódio 22 a 26 (26 filler)</td>
+            <td>Capítulo 39 a 43</td>
+          </tr>
+          <tr>
+            <td>Torre Celestial</td>
+            <td>Episódio 37 a 44</td>
+            <td>Episódio 27 a 36</td>
+            <td>Capítulo 44 a 63</td>
+          </tr>
+          <tr>
+            <td>Leilão de Yorkshin</td>
+            <td>Episódio 45 a 70 (46 semi)</td>
+            <td>Episódio 37 a 58</td>
+            <td>Capítulo 64 a 119</td>
+          </tr>
+          <tr>
+            <td>Greed Island</td>
+            <td>Episódio 71 a 92 (Fim do Anime)</td>
+            <td>Episódio 59 a 75</td>
+            <td>Capítulo 120 a 185</td>
+          </tr>
+          <tr>
+            <td>Formigas Quimera</td>
+            <td>Não adaptado</td>
+            <td>Episódio 76 a 136</td>
+            <td>Capítulo 186 a 318</td>
+          </tr>
+          <tr>
+            <td>Eleição</td>
+            <td>Não adaptado</td>
+            <td>Episódio 137 a 148 (Fim do anime)</td>
+            <td>Capítulo 319 a 339</td>
+          </tr>
+          <tr>
+            <td>Expedição ao Continente Negro</td>
+            <td>Não adaptado</td>
+            <td>Não adaptado</td>
+            <td>Capítulo 340 a 348</td>
+          </tr>
+          <tr>
+            <td>Concurso de Sucessão</td>
+            <td>Não adaptado</td>
+            <td>Não adaptado</td>
+            <td>Capítulo 349 a 390 (arco não finalizado, mangá em hiato)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div>
+      <h1 class="text-center text-white" id="personagens-hunters">
+        Personagens
+      </h1>
+    </div>
+    <div class="container container-fluid my-4">
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <div class="card h-100" style="background-color: #333">
+            <img
+              src="img/img_trabalho-5.jpg"
+              class="card-img-top img-fluid"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title text-white">Gon Freecss</h5>
+              <p class="card-text text-white">
+                Gon Freecss (ゴン＝フリークス, Gon Furīkusu ) é um caçador
+                novato e filho de Ging Freecss . Encontrar seu pai é a motivação
+                de Gon para se tornar um Caçador. [ 7 ] Ele foi o protagonista
+                principal da maior parte da série, tendo desempenhado esse papel
+                nos arcos Hunter Exam , Heavens Arena , Greed Island e Chimera
+                Ant . Ele também foi o deuteragonista do arco Yorknew City .
+              </p>
+            </div>
+            <div class="card-footer">
+              <small class="text-body-secondary"
+                ><p class="text-white">Last updated 3 mins ago</p></small
+              >
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100" style="background-color: #333">
+            <img
+              src="img/img_trabalho-6.jpg"
+              class="card-img-top img-fluid"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title text-white">Killua Zoldyck</h5>
+              <p class="card-text text-white">
+                Killua Zoldyck (キルア＝ゾルディック, Kirua Zorudikku ) é o
+                terceiro filho de Silva e Kikyo Zoldyck e herdeiro da Família
+                Zoldyck , até fugir de casa e se tornar um Caçador Novato . Ele
+                é o melhor amigo de Gon Freecss e atualmente viaja com Alluka
+                Zoldyck . Ele atuou como deuteragonista da série, tendo atuado
+                nos arcos Heavens Arena , Greed Island e Chimera Ant . Ele foi o
+                protagonista principal do 13º arco Hunter Chairman. Ele também
+                foi o tritagonista do arco Hunter Exam e do arco Yorknew City .
+              </p>
+            </div>
+            <div class="card-footer">
+              <small class="text-body-secondary">
+                <p class="text-white">Last updated 3 mins ago</p></small
+              >
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100" style="background-color: #333">
+            <img
+              src="img/img_trabalho-7.jpg"
+              class="card-img-top img-fluid"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title text-white">Kurapika</h5>
+              <p class="card-text text-white">
+                Kurapika (クラピカ, Kurapika ) é o último sobrevivente do Clã
+                Kurta . Ele é um Caçador da Lista Negra e o atual subchefe da
+                organização fundada por Light Nostrade . Ele é um membro dos
+                Zodíacos com o codinome " Rat " (ストル, Ne ). Seu objetivo é
+                vingar seu clã e recuperar os Olhos Escarlates restantes . 子ね
+                Ele assume o papel de protagonista principal nos arcos Yorknew
+                City e Succession Contest . Ele também foi o deuteragonista do
+                arco Hunter Exam .
+              </p>
+            </div>
+            <div class="card-footer">
+              <small class="text-body-secondary">
+                <p class="text-white">Last updated 3 mins ago</p></small
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container container-fluid my-4">
+      <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseOne"
+              aria-expanded="true"
+              aria-controls="collapseOne"
+              style="background-color: #333"
+            >
+              <h5 class="text-white">Mais Personagens</h5>
+            </button>
+          </h2>
+          <div
+            id="collapseOne"
+            class="accordion-collapse collapse"
+            data-bs-parent="#accordionExample"
+            style="background-color: #333"
+          >
+            <div class="accordion-body">
+              <div class="card-group">
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                  <div class="col">
+                    <div class="card h-100" style="background-color: #575757">
+                      <img
+                        src="img/img_trabalho-8.jpg"
+                        class="card-img-top"
+                        alt="..."
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title text-white">
+                          Leorio Paradinight
+                        </h5>
+                        <p class="card-text text-white">
+                          Leorio Paradinight (レオリオ＝パラディナイト, Reorio
+                          Paradinaito ) é um caçador novato e membro do Zodíaco
+                          com o codinome " Javali " ( , I ). Atualmente é
+                          estudante de medicina, estudando para se tornar
+                          médico. 亥
+                        </p>
+                      </div>
+                      <div class="card-footer">
+                        <small class="text-body-secondary"
+                          ><p class="text-white">Last updated 3 mins ago</p>
+                        </small>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="card h-100" style="background-color: #575757">
+                      <img
+                        src="img/img_trabalho-9.jpg"
+                        style="height: 420px"
+                        class="card-img-top"
+                        alt="..."
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title text-white">Isaac Netero</h5>
+                        <p class="card-text text-white">
+                          Isaac Netero (アイザック＝ネテロ, Aizakku Netero ) foi
+                          o 12º presidente da Hunter Association [ 4 ] e o chefe
+                          da Comissão de Exames. [ 5 ] Bem como o pai de Beyond
+                          Netero. Em sua juventude, ele foi exaltado como o
+                          usuário de Nen mais poderoso do mundo e manteve uma
+                          força terrível mesmo em sua velhice.
+                        </p>
+                      </div>
+                      <div class="card-footer">
+                        <small class="text-body-secondary">
+                          <p class="text-white">Last updated 3 mins ago</p>
+                        </small>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="card h-100" style="background-color: #575757">
+                      <img
+                        src="img/img_trabalho-10.jpg"
+                        class="card-img-top"
+                        alt="..."
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title text-white">Ging Freecss</h5>
+                        <p class="card-text text-white">
+                          Ging Freecss (ジン＝フリークス, Jin Furīkusu ) é o pai
+                          de Gon Freecss. Ele é um Caçador de Ruínas de Estrela
+                          Dupla [ 2 ] (embora possa solicitar uma Licença de
+                          Estrela Tripla), [ 3 ] e um ex-Zodíaco [ 4 ] com o
+                          codinome " Javali " ( , I ). [ 5 ] Encontrar Ging foi
+                          a motivação de Gon para se tornar um Caçador.
+                        </p>
+                      </div>
+                      <div class="card-footer">
+                        <small class="text-body-secondary">
+                          <p class="text-white">Last updated 3 mins ago</p>
+                        </small>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="card h-100" style="background-color: #575757">
+                      <img
+                        src="img/img_trabalho-11.jpg"
+                        class="card-img-top"
+                        alt="..."
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title text-white">Hisoka Morow</h5>
+                        <p class="card-text text-white">
+                          Hisoka Morow (ヒソカ＝モロウ, Hisoka Morou ) é um
+                          Caçador Profissional e ex-membro nº 4 da Trupe
+                          Fantasma ; sua força física o coloca em terceiro lugar
+                          no grupo. Ele está sempre em busca de oponentes fortes
+                          e poupa aqueles com grande potencial, como Gon e
+                          Killua , para que se tornem fortes o suficiente para
+                          desafiá-lo. Ele serviu originalmente como o
+                          antagonista principal do arco do Exame Hunter e do
+                          arco da Arena Celestial , antes de se tornar um
+                          personagem coadjuvante durante o arco da Cidade de
+                          Yorknew e o arco da Ilha da Ganância . Durante o 13º
+                          arco da Eleição do Presidente Hunter, ele repete seu
+                          papel como antagonista secundário.
+                        </p>
+                        <div class="card-footer">
+                          <small class="text-body-secondary"
+                            ><p class="text-white">Last updated 3 mins ago</p>
+                          </small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="card h-100" style="background-color: #575757">
+                      <img
+                        src="img/img_trabalho-12.jpg"
+                        style="height: 420px"
+                        class="card-img-top"
+                        alt="..."
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title text-white">Illumi Zoldyck</h5>
+                        <p class="card-text text-white">
+                          Illumi Zoldyck (イルミ＝ゾルディック, Irumi Zorudikku
+                          ) é um assassino profissional de elite, [ 4 ] e o
+                          filho mais velho de Silva e Kikyo Zoldyck . Durante o
+                          287º Exame Hunter , ele apareceu sob o disfarce de
+                          Gittarackur (ギタラクル, Gitarakuru ). A pedido de
+                          Hisoka , Illumi se junta à Trupe Fantasma como
+                          substituto de Uvogin , tornando-se o membro nº 11 da
+                          Trupe. [ 2 ] Ele serviu como antagonista secundário do
+                          arco do Exame Hunter e o principal do 13º arco da
+                          Eleição do Presidente Hunter .
+                        </p>
+                      </div>
+                      <div class="card-footer">
+                        <small class="text-body-secondary">
+                          <p class="text-white">Last updated 3 mins ago</p>
+                        </small>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="card h-100" style="background-color: #575757">
+                      <img
+                        src="img/chorllo.jpg"
+                        style="height: 420px"
+                        class="card-img-top"
+                        alt="..."
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title text-white">Chrollo Lucilfer</h5>
+                        <p class="card-text text-white">
+                          Chrollo Lucilfer (クロロ＝ルシルフル, Kuroro
+                          Rushirufuru ) é o fundador, líder e membro #0 da Trupe
+                          Fantasma , [ 4 ] e serviu como o principal antagonista
+                          do arco da Cidade de Yorknew . Sua força física ficou
+                          em sétimo lugar entre o grupo. [ 7 ]
+                        </p>
+                      </div>
+                      <div class="card-footer">
+                        <small class="text-body-secondary">
+                          <p class="text-white">Last updated 3 mins ago</p>
+                        </small>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="card h-100" style="background-color: #575757">
+                      <img
+                        src="img/genthru.jpg"
+                        class="card-img-top"
+                        alt="..."
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title text-white">Genthru</h5>
+                        <p class="card-text text-white">
+                          Genthru (ゲンスルー, Gensurū ) é o antigo líder do
+                          grupo Bomber , cujos membros incluíam Sub e Bara ; [ 5
+                          ] ele estava entre os jogadores que tentavam terminar
+                          o jogo Greed Island . [ 6 ] Ele também era conhecido
+                          como Bomber ( Bomā ) entre os jogadores de Greed
+                          Island. [ 7 ] Genthru serve como o principal
+                          antagonista do arco Greed Island . 爆弾魔
+                        </p>
+                        <div class="card-footer">
+                          <small class="text-body-secondary">
+                            <p class="text-white">Last updated 3 mins ago</p>
+                          </small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="card h-100" style="background-color: #575757">
+                      <img
+                        src="img/meruem.jpg"
+                        style="height: 420px"
+                        class="card-img-top"
+                        alt="..."
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title text-white">Meruem</h5>
+                        <p class="card-text text-white">
+                          Meruem (メルエム, Meruemu ) foi o filho mais poderoso
+                          da Rainha Formiga Quimera . Ele era conhecido como o "
+                          Rei " ( , Ō ) das Formigas Quimera , [ 2 ] e serviu
+                          como o principal antagonista do arco Formiga Quimera .
+                          王
+                        </p>
+                      </div>
+                      <div class="card-footer">
+                        <small class="text-body-secondary">
+                          <p class="text-white">Last updated 3 mins ago</p>
+                        </small>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="card h-100" style="background-color: #575757">
+                      <img
+                        src="img/pariston.jpg"
+                        style="height: 420px"
+                        class="card-img-top"
+                        alt="..."
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title text-white">
+                          Colina de Pariston
+                        </h5>
+                        <p class="card-text text-white">
+                          Pariston Hill (パリストン＝ヒル, Parisuton Hiru ) é um
+                          Caçador Triplo-Estrela [ 1 ] e ex-13º Presidente [ 2 ]
+                          e 12º Vice -Presidente da Associação de Caçadores .
+                          Ele também é um ex-membro dos Zodíacos com o codinome
+                          " Rat " ( Ne ) . [ 1 ] Pariston serve como um dos dois
+                          principais antagonistas do arco da 13ª Eleição do
+                          Presidente dos Caçadores .
+                        </p>
+                      </div>
+                      <div class="card-footer">
+                        <small class="text-body-secondary">
+                          <p class="text-white">Last updated 3 mins ago</p>
+                        </small>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="card h-100" style="background-color: #575757">
+                      <img
+                        src="img/mito.jpg"
+                        style="height: 420px"
+                        class="card-img-top"
+                        alt="..."
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title text-white">Mito Freecss</h5>
+                        <p class="card-text text-white">
+                          Mito Freecss (ミト＝フリークス, Mito Furīkusu ) é
+                          prima de Ging Freecss e mãe adotiva de Gon Freecss . [
+                          3 ]
+                        </p>
+                      </div>
+                      <div class="card-footer">
+                        <small class="text-body-secondary"
+                          ><p class="text-white">Last updated 3 mins ago</p>
+                        </small>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="card h-100" style="background-color: #575757">
+                      <img
+                        src="img/alluka.jpg"
+                        style="height: 420px"
+                        class="card-img-top"
+                        alt="..."
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title text-white">Alluka Zoldyck</h5>
+                        <p class="card-text text-white">
+                          Meruem (メルエム, Meruemu ) foi o filho mais poderoso
+                          da Rainha Formiga Quimera . Ele era conhecido como o "
+                          Rei " ( , Ō ) das Formigas Quimera , [ 2 ] e serviu
+                          como o principal antagoAlluka Zoldyck
+                          (アルカ＝ゾルディック, Aruka Zorudikku ) é a segunda
+                          filha mais nova de Silva e Kikyo Zoldyck . Em
+                          circunstâncias desconhecidas, ela foi possuída por uma
+                          misteriosa criatura do Continente Negro , que sua
+                          família chamou de Nanika . As duas atualmente
+                          compartilham o corpo de Alluka.nista do arco Formiga
+                          Quimera . 王
+                        </p>
+                      </div>
+                      <div class="card-footer">
+                        <small class="text-body-secondary">
+                          <p class="text-white">Last updated 3 mins ago</p>
+                        </small>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="card h-100" style="background-color: #575757">
+                      <img
+                        src="img/pitou.jpg"
+                        style="height: 420px"
+                        class="card-img-top"
+                        alt="..."
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title text-white">Neferpitou</h5>
+                        <p class="card-text text-white">
+                          Neferpitou (ネフェルピトー, Neferupitō ), apelidada de
+                          Pitou (ピトー, Pitō ), era uma formiga-quimera
+                          humanoide felina e a primogênita dos três guardas
+                          reais do Rei Formiga-quimera . Ela também serviu como
+                          uma das principais antagonistas do arco
+                          Formiga-quimera .
+                        </p>
+                      </div>
+                      <div class="card-footer">
+                        <small class="text-body-secondary">
+                          <p class="text-white">Last updated 3 mins ago</p>
+                        </small>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="card h-100" style="background-color: #575757">
+                      <img
+                        src="img/pouf.jpg"
+                        style="height: 420px"
+                        class="card-img-top"
+                        alt="..."
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title text-white">Shaiapouf</h5>
+                        <p class="card-text text-white">
+                          Shaiapouf (シャウアプフ, Shauapufu ), apelidado de
+                          Pouf (プフ, Pufu ), era uma formiga quimera
+                          humanoide-borboleta e um dos guardas reais do Rei
+                          Formiga Quimera . Ele também serviu como um dos
+                          principais antagonistas do arco Formiga Quimera .
+                        </p>
+                      </div>
+                      <div class="card-footer">
+                        <small class="text-body-secondary">
+                          <p class="text-white">Last updated 3 mins ago</p>
+                        </small>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="card h-100" style="background-color: #575757">
+                      <img
+                        src="img/after netero.jpg"
+                        style="height: 420px"
+                        class="card-img-top"
+                        alt="..."
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title text-white">Beyond Netero</h5>
+                        <p class="card-text text-white">
+                          Beyond Netero (ビヨンド＝ネテロ, Biyondo Netero ) é o
+                          líder ( , Sō Sekininsha —lit. "Gerente Geral") da
+                          Equipe de Expedição do Continente Negro e filho de
+                          Isaac Netero . Ele está atualmente tentando alcançar o
+                          Continente Negro . [ 1 ] 総 そう 責 せき você にん sim
+                        </p>
+                      </div>
+                      <div class="card-footer">
+                        <small class="text-body-secondary">
+                          <p class="text-white">Last updated 3 mins ago</p>
+                        </small>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col">
+                    <div class="card h-100" style="background-color: #575757">
+                      <img
+                        src="img/cheadle.jpg"
+                        style="height: 420px"
+                        class="card-img-top"
+                        alt="..."
+                      />
+                      <div class="card-body">
+                        <h5 class="card-title text-white">Cheadle Yorkshire</h5>
+                        <p class="card-text text-white">
+                          Cheadle Yorkshire (チードル＝ヨークシャー, Chīdoru
+                          Yōkushā ) é uma Caçadora de Doenças Tripla-Estrela [ 3
+                          ] e membro dos Zodíacos com o codinome " Cachorro " (
+                          Inu ) . [ 4 ] Ela é a 14ª e atual Presidente da Hunter
+                          Association , [ 5 ] bem como membro da Equipe
+                          Científica criada em preparação para a expedição ao
+                          Continente Negro . [ 1 ]戌
+                        </p>
+                      </div>
+                      <div class="card-footer">
+                        <small class="text-body-secondary">
+                          <p class="text-white">Last updated 3 mins ago</p>
+                        </small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+              
+            </div>
+            
+          </div>
+          
+        </div>
+        
+      </div>
+      
+    </div>
+    
+    
+  <div class="container-fluid my-4 text-center text-white">
+    <h1 id="Fanarts">Fanarts</h1>
+
+    <div class="row row-cols-2 row-cols-lg-5 g-2 g-lg-3">
+      <div class="col">
+        <img src="img/fanart1.jpg" alt="Fanart 1" class="img-fluid my-4" style="height: 300px; width: 600px;">
+      </div>
+      <div class="col">
+        <img src="img/fanart2.jpg" alt="Fanart 2" class="img-fluid my-4" style="height: 300px; width: 600px;">
+      </div>
+      <div class="col">
+        <img src="img/fanart3.jpg" alt="Fanart 3" class="img-fluid my-4" style="height: 300px; width: 600px;">
+      </div>
+      <div class="col">
+        <img src="img/fanart4.jpg" alt="Fanart 4" class="img-fluid my-4" style="height: 300px; width: 600px;">
+      </div>
+      <div class="col">
+        <img src="img/fanart5.jpg" alt="Fanart 5" class="img-fluid my-4" style="height: 300px; width: 600px;">
+      </div>
+    </div>
+
+    <div class="my-4 p-4">
+      <label for="formFileDisabled" class="form-label">
+        <h3>Coloque sua Fanart também</h3>
+      </label>
+      <input class="form-control" type="file" id="formFileDisabled">
+    </div>
+  </div>
+ 
+  <div class="container-fluid text-center text-white my-4">
+    <h1 id="Musicas e Aberturas">Músicas e Aberturas</h1>
+
+    <ul class="list-group list-group-flush my-4 p-4">
+      <h3>Aberturas de Hunter x Hunter (1999)</h3>
+      <a href="https://www.youtube.com/watch?v=_ykSNapZAVE" class="text-decoration-none">
+        <li class="list-group-item text-white" style="background-color: #333;">"Ohayou" – Keno (Episódios 1–48)</li>
+      </a>
+      <a href="https://www.youtube.com/watch?v=iP9K4QvVKGg" class="text-decoration-none">
+        <li class="list-group-item text-white" style="background-color: #333;">"Taiyou wa Yoru mo Kagayaku" – Wino (Episódios 49–62)</li>
+      </a>
+
+      <h3>Encerramentos de Hunter x Hunter (1999)</h3>
+      <a href="https://www.youtube.com/watch?v=5HmtDElNT_A" class="text-decoration-none">
+        <li class="list-group-item text-white" style="background-color: #333;">"Kaze no Uta" – Minako Honda (Episódios 1–31)</li>
+      </a>
+      <a href="https://www.youtube.com/watch?v=gfihrrP2ikU" class="text-decoration-none">
+        <li class="list-group-item text-white" style="background-color: #333;">"E-Jan – Do You Feel Like I Feel" – Masato Nagai (Episódios 32–50)</li>
+      </a>
+      <a href="https://www.youtube.com/watch?v=UiQ5bePTi9k" class="text-decoration-none">
+        <li class="list-group-item text-white" style="background-color: #333;">"Hotaru" – Masato Nagai (Episódios 51–62)</li>
+      </a>
+
+      <h3>Aberturas de Hunter x Hunter (2011)</h3>
+      <a href="https://www.youtube.com/watch?v=6q3gd47tTVw" class="text-decoration-none">
+        <li class="list-group-item text-white" style="background-color: #333;">"Departure!" – Masatoshi Ono (Episódios 1–26, 50–52, 62–75, 137–147)</li>
+      </a>
+      <a href="https://www.youtube.com/watch?v=qibSkLoSVAA" class="text-decoration-none">
+        <li class="list-group-item text-white" style="background-color: #333;">"Departure! -Second Version-" – Masatoshi Ono (Episódios 27–49, 76–103, 109–134, 136)</li>
+      </a>
+      <a href="https://www.youtube.com/watch?v=faqmNf_fZlE" class="text-decoration-none">
+        <li class="list-group-item text-white" style="background-color: #333;">"Departure! -Opening Tokubetsu-hen-" – Masatoshi Ono (Episódios 53–61, 104–108)</li>
+      </a>
+
+      <h3>Encerramentos de Hunter x Hunter (2011)</h3>
+      <a href="https://www.youtube.com/watch?v=mP0Ej28JeCs" class="text-decoration-none">
+        <li class="list-group-item text-white" style="background-color: #333;">"Just Awake" – Fear, and Loathing in Las Vegas (Episódios 1–26)</li>
+      </a>
+      <a href="https://www.youtube.com/watch?v=vDOP-mgSQG0" class="text-decoration-none">
+        <li class="list-group-item text-white" style="background-color: #333;">"Hunting for Your Dream" – Galneryus (Episódios 27–50, 52–58)</li>
+      </a>
+      <a href="https://www.youtube.com/watch?v=TB1A0DIX1wY" class="text-decoration-none">
+        <li class="list-group-item text-white" style="background-color: #333;">"Reason" – Yuzu (Episódios 59–75, 147)</li>
+      </a>
+      <a href="https://www.youtube.com/watch?v=kc6MHszfb2I" class="text-decoration-none">
+        <li class="list-group-item text-white" style="background-color: #333;">"Nagareboshi Kirari" – Yuzu (Episódios 76–98)</li>
+      </a>
+      <a href="https://www.youtube.com/watch?v=-U_D-566VpA" class="text-decoration-none">
+        <li class="list-group-item text-white " style="background-color: #333;">"Hyōri Ittai" – Yuzu feat. Hyadain (Episódios 99–146)</li>
+      </a>
+    </ul>
+  </div>
+
+
+
+  <footer
+      class="text-white text-center text-lg-start mt-auto"
+      style="background-color: #333"
+    >
+      <div class="container p-4">
+        <div class="row">
+          
+          <div class="col-lg-6 col-md-12 mb-4">
+            <h5 class="text-uppercase">Sobre nós</h5>
+            <p>
+              Este site foi criado por um fã e para fãs.
+              Nosso objetivo é compartilhar conteúdos,
+              ideias e paixões com todos que amam o mesmo universo que nós.
+              Aqui, cada detalhe é feito com carinho pensando na comunidade.
+            </p>
+            </p>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h5 class="text-uppercase">Links úteis</h5>
+            <ul class="list-unstyled mb-0">
+              <li><a href="#logo" class="text-white">Início</a></li>
+              </ul>
+          </div>
+          
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h5 class="text-uppercase">Redes sociais</h5>
+            <ul class="list-unstyled mb-0">
+              <li><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" class="text-white">Facebook</a></li>
+              <li><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" class="text-white">Instagram</a></li>
+              <li><a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" class="text-white">Twitter</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center p-3 bg-secondary">
+        © 2025 Meu Site. Todos os direitos reservados.Se copiar vai pro inferno!!Foi avisado
+      </div>
+    </footer>
+  </body>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+    crossorigin="anonymous"
+  ></script>
+</html>
+          
+
+      
